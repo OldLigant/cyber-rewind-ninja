@@ -1,0 +1,16 @@
+{
+ "maps": [
+  "D:\\ai-arena\\game\\workspace\\maps\\catwalk.txt",
+  "D:\\ai-arena\\game\\workspace\\maps\\foundry.txt",
+  "D:\\ai-arena\\game\\workspace\\maps\\pitbox.txt",
+  "D:\\ai-arena\\game\\workspace\\maps\\skydeck.txt",
+  "D:\\ai-arena\\game\\workspace\\maps\\thicket.txt",
+  "D:\\ai-arena\\game\\maps_hidden\\crossyard.txt",
+  "D:\\ai-arena\\game\\maps_hidden\\longhall.txt",
+  "D:\\ai-arena\\game\\maps_hidden\\moat.txt"
+ ],
+ "duel_games": 100,
+ "ffa_games": 24,
+ "seed_base": 20001,
+ "workers": 4
+}

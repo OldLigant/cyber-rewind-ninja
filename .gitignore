@@ -1,0 +1,19 @@
+# 编译产物（python build_engine.py、match.py 生成）
+*.exe
+*.o
+*.obj
+workspace/build/
+workspace/bots/
+workspace/replays/
+workspace/clock.json
+
+# 本地跑赛的输出（tournament/run.py --out）
+my_run/
+
+# Python
+__pycache__/
+*.pyc
+
+# 渲染器的中间文件和成片
+renderer/work/
+*.mp4

@@ -1,0 +1,38 @@
+{
+ "gpt-6.2-sol": {
+  "reason": "self",
+  "used": "player.cpp",
+  "sha256": "c211fd3633c779f40f83b0ec7d46bd200ebc206b052b2e2a961bad5d9e2afb3a",
+  "check": "ok"
+ },
+ "gpt-6.2-astra": {
+  "reason": "deadline",
+  "used": "player.cpp",
+  "sha256": "742076221366e10e9491ac8760f56823edf468805045f21b1033546c9fee5228",
+  "check": "ok"
+ },
+ "claude-fable-5.2": {
+  "reason": "self",
+  "used": "player.cpp",
+  "sha256": "2e31ce28fa40a0336a57a3e98eb8ce5ac472d1c20af590db2f23da7c2808feb9",
+  "check": "ok"
+ },
+ "claude-opus-5.5": {
+  "reason": "self",
+  "used": "player.cpp",
+  "sha256": "cf61a19d9e16a64a8d07e198acba11844ab129e556e5e10839b563de45d2efd1",
+  "check": "ok"
+ },
+ "gemini-4-carbon": {
+  "reason": "self",
+  "used": "player.cpp",
+  "sha256": "45a35e2e772510615e23fed6446cdbf0cb2accb50487aa6c1f528133a2c8633a",
+  "check": "ok"
+ },
+ "gemini-4-neon": {
+  "reason": "self",
+  "used": "player.cpp",
+  "sha256": "2f953200b0b04cea7d098084e3f0ad950126102fa6696d6e51fd6ba83fa69711",
+  "check": "ok"
+ }
+}
