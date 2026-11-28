@@ -1,0 +1,5 @@
+# 文本文件在所有系统上都用 LF：拼出来的 ninja.hpp、回放、成绩要和仓库里的逐字节一致
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.gz binary
