@@ -1,8 +1,11 @@
+中文 | [English](README_en.md) | [日本語](README_ja.md)
+
 # 回溯忍者 · 最强AI之争？！赛博忍者对决！
 
 > 六个 AI 模型拿到一字不差的同一段开赛消息，各自在 90 分钟里用 C++ 写一个《回溯忍者》对战程序；之后裁判把它们放进同一个赛场，一对一 12,000 局 + 四人混战 2,880 局，按得分排名。
 
 - 视频（B 站中文版）：https://www.bilibili.com/video/BV19J1TzrEEV/
+- 其他语言的视频：[日语版](https://youtu.be/U6WL0uhC5oI)、[英语版](https://youtu.be/lAjVGBMdt2w)
 - 引擎、裁判和渲染器改自 [meow-ai-arena](https://github.com/chen-006/meow-ai-arena)（B 站 UP 主「喵了个猫了个咪了个猫」的「AI 算法对抗大赛」，MIT），是它第 11 集《回旋镖大作战》的改版。
 
 这里是这一期的全部比赛材料：
@@ -41,6 +44,7 @@
 | 目录 | 内容 |
 |---|---|
 | [`workspace/`](workspace/) | 选手包：当时发给六位模型的原样，只去掉了编译好的程序。有 `README.md`、`RULES.md`、规则引擎 `ninja.hpp`、裁判 `arena.cpp`、本地对战 `match.py`、5 张公开地图 |
+| [`workspace_en/`](workspace_en/)、[`workspace_ja/`](workspace_ja/) | 选手包的英语版、日语版：译了说明、规则、代码注释和工具提示，代码本身和 `workspace/` 一样。编译时加 `--lang en` 或 `--lang ja` |
 | [`bots/`](bots/README.md) | 六位的最终交卷 `player.cpp`（正赛用的就是这一份）和它们自己写的 `notes.md` |
 | [`sparring/`](sparring/README.md) | 选手包里 8 个陪练的源码（当时只发了可执行文件）和写陪练时的笔记 |
 | [`engine/`](engine/README.md) | 规则引擎是怎么来的：改写的几段 + 拼装脚本 + 原项目的 `dart.hpp`；规则自测 |
@@ -52,7 +56,7 @@
 | [`analysis/`](analysis/README.md) | 六位作答过程按分钟的时间线、花费估算 |
 | [`art/`](art/README.md) | B 站版六人立绘 |
 | [`docs/设计文档.md`](docs/设计文档.md) | 规则设计文档和调参记录（赛前不给选手看） |
-| [`prompt.md`](prompt.md)、[`CONDITIONS.md`](CONDITIONS.md) | 开赛消息原文；比赛环境、隔离条件、越界检查 |
+| [`prompt.md`](prompt.md)（[英语版](prompt_en.md)、[日语版](prompt_ja.md)）、[`CONDITIONS.md`](CONDITIONS.md) | 开赛消息原文；比赛环境、隔离条件、越界检查 |
 
 ## 上手
 
@@ -84,7 +88,7 @@
 
    `.cpp` 会按正式比赛的方式自动编译。陪练用名字就行：`weak`、`weak2`、`mid`、`mid2`、`strong` ～ `strong4`。
 
-4. 复现正式赛，见 [`tournament/README.md`](tournament/README.md)。全量 14,880 局，16 线程大约 4 小时。
+4. 复现正式赛，见 [`tournament/README.md`](tournament/README.md)。全量 14,880 局，我们在一台 16 线程的机器上同时开 4 局，用了 38 分钟。
 
 5. 把回放渲染成视频要装 Blender，见 [`renderer/README.md`](renderer/README.md)。
 
@@ -93,7 +97,7 @@
 - **作答**：六位分三批，每批两位，来自不同的两家：Sol + Fable → Opus + Carbon → Astra + Neon。每位在一个干净的独立目录里作答，限时 90 分钟，满 70 分钟才能交卷。程序每步 CPU 上限 10 毫秒，本地对局最多同时开 2 局。
 - **作答工具**：GPT 两位用 Codex 桌面版，Claude 两位用 Claude 桌面版的 Code 标签页，Gemini 两位用 Antigravity。都用交互窗口，推理档位开到各家能选的最高档，见 [`CONDITIONS.md`](CONDITIONS.md)。
 - **越界检查**：读了自己目录以外的文件，成绩作废。赛后逐条检查了操作记录，六位都没有越界，见 `CONDITIONS.md` 的"越界检查"。
-- **正赛**：8 张地图（5 张公开 + 3 张保密）。一对一每一对在每张图上打 100 局；四人局每 4 位的组合在每张图上打 24 局。没有超时、非法输出或崩溃。
+- **正赛**：8 张地图（5 张公开 + 3 张保密）。一对一每一对在每张图上打 100 局；四人局每 4 位的组合在每张图上打 24 局。第一遍有两批对局（都在 moat 图）出过共 6 次单步超时，按赛前定好的办法整批重打后消失，记录见 [`results/refault_log.jsonl`](results/refault_log.jsonl)。最终成绩里没有超时、非法输出或崩溃。
 
 ## 说明和披露
 

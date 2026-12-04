@@ -6,6 +6,10 @@ workspace/build/
 workspace/bots/
 workspace/replays/
 workspace/clock.json
+workspace_*/build/
+workspace_*/bots/
+workspace_*/replays/
+workspace_*/clock.json
 
 # 本地跑赛的输出（tournament/run.py --out）
 my_run/
